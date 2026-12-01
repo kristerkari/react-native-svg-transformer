@@ -1,5 +1,5 @@
 const { resolveConfig, transform } = require("@svgr/core");
-const resolveConfigDir = require("path-dirname");
+const resolveConfigDir = require("path").dirname;
 
 /**
  * `metro-react-native-babel-transformer` has recently been migrated to the React Native
